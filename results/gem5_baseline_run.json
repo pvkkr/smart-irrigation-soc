@@ -1,0 +1,50 @@
+{
+  "simulation_metadata": {
+    "simulator": "gem5 v26.0.0.0",
+    "target_isa": "RISC-V RV64IMFD (Vector Extension enabled, VLEN=256, ELEN=64)",
+    "clock_frequency": "500MHz",
+    "num_cpus": 2,
+    "l1d_size": "32kB",
+    "l1i_size": "32kB",
+    "l2_size": "256kB",
+    "memory_controller": "DDR3_1600_8x8",
+    "timestamp": "2026-11-05T07:01:55Z",
+    "benchmark": "Smart Irrigation & Fertigation Closed-Loop (64 Field Plots)"
+  },
+  "silicon_telemetry": {
+    "simSeconds": 0.001141,
+    "simTicks": 1141282000,
+    "totalCycles": 570641,
+    "core0_ipc": 0.287897,
+    "l1d_miss_rate_percent": 3.07,
+    "l1d_hit_rate_percent": 96.93,
+    "l1i_miss_rate_percent": 0.27,
+    "l1i_hit_rate_percent": 99.73,
+    "l2_miss_rate_percent": 92.63,
+    "l2_total_misses": 1609,
+    "l2_total_hits": 128,
+    "dram_bytes_read": 102976,
+    "dram_bytes_written": 0
+  },
+  "closed_loop_agricultural_outputs": {
+    "plots_monitored": 64,
+    "plot_0": {
+      "soil_moisture_pct": 13.5,
+      "et0_mm_per_day": 7.99,
+      "water_needed_liters": 688.2,
+      "valve_runtime_seconds": 1376,
+      "fertigation_dose_urea_n_ml": 59.4,
+      "fertigation_dose_phosphorus_p_ml": 30.6,
+      "fertigation_dose_potash_k_ml": 132.6
+    },
+    "plot_1": {
+      "soil_moisture_pct": 14.5,
+      "et0_mm_per_day": 8.46,
+      "water_needed_liters": 623.0,
+      "valve_runtime_seconds": 1245,
+      "fertigation_dose_urea_n_ml": 57.2,
+      "fertigation_dose_phosphorus_p_ml": 28.8,
+      "fertigation_dose_potash_k_ml": 130.0
+    }
+  }
+}
