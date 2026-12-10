@@ -1,4 +1,5 @@
 {
+  "archive_note": "Earlier Nov 5, 2025 single-run archive using v1 <22.0% threshold logic (570,641 cycles, 0.287897 Core 0 IPC, 102,976 B reads). Separate from the paired compare_compact.py Baseline vs. Proposed preliminary v1 run shown in Fig. 6 and Table III of the paper (570,757 vs. 757,541 cycles, 1,152 B -> 0 B).",
   "simulation_metadata": {
     "simulator": "gem5 v26.0.0.0",
     "target_isa": "RISC-V RV64IMFD (Vector Extension enabled, VLEN=256, ELEN=64)",
